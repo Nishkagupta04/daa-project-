@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#" class="logo">Sorting Visualizer</a>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#algorithms">Algorithms</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home">
+        <div class="main-content">
+            <h1>Visualize Sorting Algorithms</h1>
+            <p>Visualize how popular sorting algorithms work step by step — see comparisons, swaps, and sorted order come to life.</p>
+        </div>
+        
+        <div class="controls-container">
+            <div class="controls-left">
+                <button id="generate-array-btn">Generate New Array</button>
+                <div class="slider-container">
+                    <label for="size-slider">Size</label>
+                    <input type="range" id="size-slider" min="10" max="150" value="50">
+                </div>
+                <div class="slider-container">
+                    <label for="speed-slider">Speed</label>
+                    <input type="range" id="speed-slider" min="1" max="100" value="50">
+                </div>
+            </div>
+            <div class="controls-right">
+                <select id="algorithm-select">
+                    <option value="bubble">Bubble Sort</option>
+                    <option value="selection">Selection Sort</option>
+                    <option value="insertion">Insertion Sort</option>
+                    <option value="merge">Merge Sort</option>
+                    <option value="quick">Quick Sort</option>
+                    <option value="heap">Heap Sort</option>
+                </select>
+                <button id="sort-btn" class="primary">Start Sorting</button>
+            </div>
+        </div>
+
+        <div id="visualizer-container">
+            <div id="bars-container"></div>
+        </div>
+
+        <div class="info-container">
+            <div class="info-box">
+                <h3>Algorithm Information</h3>
+                <p id="algo-info">Select an algorithm to see its details.</p>
+                <p><strong>Time Complexity:</strong> <span id="time-complexity">N/A</span></p>
+            </div>
+            <div class="stats-box">
+                <h3>Statistics</h3>
+                <p><strong>Comparisons:</strong> <span id="comparisons">0</span></p>
+                <p><strong>Swaps/Merges:</strong> <span id="swaps">0</span></p>
+            </div>
+        </div>
+    </main>
+
+    <section id="algorithms">
+        <h2>Sorting Algorithms</h2>
+        <div class="algo-grid">
+            <div class="algo-card">
+                <h3>Bubble Sort</h3>
+                <p>A simple algorithm that repeatedly steps through the list, compares adjacent elements, and swaps them if they are in the wrong order.</p>
+            </div>
+            <div class="algo-card">
+                <h3>Selection Sort</h3>
+                <p>An in-place comparison sorting algorithm that divides the input list into two parts: a sorted sublist and an unsorted sublist.</p>
+            </div>
+             <div class="algo-card">
+                <h3>Insertion Sort</h3>
+                <p>Builds the final sorted array one item at a time. It iterates through an input array and removes one element per iteration, finds the place the element belongs in the array, and then places it there.</p>
+            </div>
+            <div class="algo-card">
+                <h3>Merge Sort</h3>
+                <p>A divide-and-conquer algorithm that divides the array into halves, sorts them recursively, and then merges the sorted halves.</p>
+            </div>
+            <div class="algo-card">
+                <h3>Quick Sort</h3>
+                <p>A highly efficient divide-and-conquer algorithm. It works by selecting a 'pivot' element and partitioning the other elements into two sub-arrays.</p>
+            </div>
+            <div class="algo-card">
+                <h3>Heap Sort</h3>
+                <p>A comparison-based sorting technique based on a Binary Heap data structure. It is similar to selection sort where we first find the maximum element and place it at the end.</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
